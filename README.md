@@ -16,7 +16,7 @@
 
 ### 2. 打开项目
 
-1. 使用 Visual Studio 打开本项目
+1. 优先使用 Visual Studio 打开 [BookManagementSystem.sln](d:/code/Book_Management_System/Book_Management_System/BookManagementSystem.sln)
 2. 确认项目引用正常
 3. 检查数据库连接字符串是否正确
 
@@ -78,6 +78,10 @@
 - [DAL](d:/code/Book_Management_System/Book_Management_System/DAL)：数据库帮助类
 - [sql](d:/code/Book_Management_System/Book_Management_System/sql)：数据库脚本
 - [docs](d:/code/Book_Management_System/Book_Management_System/docs)：项目文档和答辩材料
+
+其中解决方案文件为：
+
+- [BookManagementSystem.sln](d:/code/Book_Management_System/Book_Management_System/BookManagementSystem.sln)
 
 ## 五、说明
 
